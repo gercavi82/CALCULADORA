@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#115e29"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="18" fill="url(#g)"/>
+  <g fill="#e6fffb" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="64" y="54" font-size="26" text-anchor="middle">UTM</text>
+    <text x="64" y="86" font-size="12" text-anchor="middle">Universidad Técnica</text>
+    <text x="64" y="102" font-size="12" text-anchor="middle">de Manabí</text>
+  </g>
+</svg>
